@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "name": "내 제작실",
+  "identifier": "my_studio",
+  "author": "me",
+  "description": "AI와 대화하며 캐릭터, 페르소나, 로어북을 만들고 고쳐서 바로 저장합니다. 령령의 마리나라 제작실(you2-use)에서 아이디어를 얻어 루미버스용으로 새로 만들었습니다.",
+  "permissions": [
+    "generation",
+    "characters",
+    "personas",
+    "world_books"
+  ],
+  "entry_backend": "backend.js",
+  "entry_frontend": "frontend.js",
+  "minimum_lumiverse_version": "1.3.0"
+}
